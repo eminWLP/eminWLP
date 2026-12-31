@@ -1,22 +1,22 @@
 {
   "username": "eminWLP",
-  "generated_at": "2026-12-30T14:17:59Z",
+  "generated_at": "2026-12-31T14:30:37Z",
   "range": {
     "start": "2025-12-28",
+    "end": "2026-12-31"
+  },
+  "total_contributions": 393,
+  "active_days": 35,
+  "avg_per_active_day": 11.2,
+  "current_streak": {
+    "length": 32,
+    "start": "2026-11-29",
     "end": "2026-12-30"
   },
-  "total_contributions": 392,
-  "active_days": 34,
-  "avg_per_active_day": 11.5,
-  "current_streak": {
-    "length": 31,
-    "start": "2026-11-29",
-    "end": "2026-12-29"
-  },
   "longest_streak": {
-    "length": 31,
+    "length": 32,
     "start": "2026-11-29",
-    "end": "2026-12-29"
+    "end": "2026-12-30"
   },
   "best_day": {
     "date": "2026-12-16",
@@ -73,7 +73,7 @@
     },
     {
       "month": "2026-12",
-      "total": 372
+      "total": 373
     }
   ],
   "days": [
@@ -1914,6 +1914,11 @@
     },
     {
       "date": "2026-12-30",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-31",
       "count": 0,
       "level": 0
     }
